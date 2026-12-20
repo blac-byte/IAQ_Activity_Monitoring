@@ -1,0 +1,11 @@
+﻿# Virtual environment
+venv/
+.venv/
+
+# Datasets
+*.csv
+DataTable*.csv
+
+# Python cache
+__pycache__/
+*.pyc

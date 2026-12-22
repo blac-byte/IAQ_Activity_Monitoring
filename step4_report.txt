@@ -1,0 +1,8 @@
+Step 4 debounced — room IN1
+======================================================================
+
+home room     co2_col           pm_col  n_events  median_dur_min  nat_min  post_min  n_nat_windows_slide  n_post_windows_slide  n_nat_windows_indep  n_post_windows_indep    verdict
+ 901  IN1 AVP_IN1_CO2 AVP_IN1_PM25_adj        84           120.0     5488      4458                 4350                  1634                   83                    54         GO
+ 913  IN1 AVP_IN1_CO2 AVP_IN1_PM25_adj        55           120.0     6682      3527                 5417                  1460                  101                    48 BORDERLINE
+ 916  IN1 AVP_IN1_CO2 AVP_IN1_PM25_adj        96           120.0     4432      3944                 3200                  1553                   64                    50         GO
+ 903  IN1 AVP_IN1_CO2 AVP_IN1_PM25_adj       214           120.0     1818      5519                 1040                  1409                   23                    49 BORDERLINE
